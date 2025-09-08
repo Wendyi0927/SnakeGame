@@ -1,0 +1,186 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.game-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+h1 {
+    color: #4CAF50;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.score, .high-score {
+    background-color: #f5f5f5;
+    padding: 8px 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.game-area {
+    margin: 0 auto;
+    position: relative;
+}
+
+#game-canvas {
+    background-color: #e8f5e9;
+    border: 2px solid #4CAF50;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+}
+
+.controls {
+    margin: 20px 0 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #388E3C;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+#pause-btn {
+    background-color: #FFC107;
+}
+
+#pause-btn:hover {
+    background-color: #FFA000;
+}
+
+#restart-btn {
+    background-color: #F44336;
+}
+
+#restart-btn:hover {
+    background-color: #D32F2F;
+}
+
+.instructions {
+    margin-top: 20px;
+    text-align: left;
+    background-color: #f5f5f5;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.instructions h2 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.instructions p {
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.speed-control {
+    margin: 10px 0;
+    text-align: center;
+}
+
+.speed-control h3 {
+    color: #4CAF50;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.speed-options {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.speed-btn {
+    background-color: #e0e0e0;
+    color: #333;
+    padding: 6px 10px;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.speed-btn:hover {
+    background-color: #d0d0d0;
+}
+
+.speed-btn.active {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* 响应式设计 */
+@media (max-width: 520px) {
+    .game-container {
+        padding: 15px;
+    }
+    
+    #game-canvas {
+        width: 100%;
+        height: auto;
+    }
+    
+    .controls {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    button {
+        width: 100%;
+    }
+    
+    .speed-options {
+        flex-wrap: wrap;
+    }
+    
+    .speed-btn {
+        flex: 1 0 18%;
+        min-width: 60px;
+    }
+}
